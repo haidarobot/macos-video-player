@@ -71,7 +71,7 @@ Hold <kbd>Space</kbd> for 2× speed, seek with the arrow keys, hover the seek ba
 Needs only the Xcode Command Line Tools (no full Xcode).
 
 ```bash
-git clone https://github.com/OWNER/REPO.git && cd REPO
+git clone https://github.com/haidarobot/macos-video-player.git && cd macos-video-player
 ./build.sh                  # → build/VideoPlayer.app (universal)
 ./scripts/make_dmg.sh       # → build/VideoPlayer-1.0.dmg
 ```
